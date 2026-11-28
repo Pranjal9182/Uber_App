@@ -85,4 +85,13 @@ public class LocationService {
         return nearByDrivers;
     }
 
+    /***
+     * Remove driver when they go offline
+     * Maps to Redis ZREM command.
+     */
+public void removeDriver(String driverId){
+    log.info("Remove driver: {}", driverId);
+    redisTemplate.opsForGeo().remove(DRIVERS_GEO_KEY,driverId);
+
+}
 }
