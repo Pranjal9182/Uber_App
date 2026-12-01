@@ -1,3 +1,11 @@
+
+
+This project was built by following the tutorial by **Yeshendra Dhaker**, Senior Lead Java Developer at IBM.
+
+- 📺 Video: [Video Title](https://youtu.be/Cdx4DF9N8d8)
+- 🎥 YouTube Channel: [@yeshendradhaker](https://www.youtube.com/@yeshendradhaker)
+
+I have added my own changes and improvements on top of the original tutorial.
 <div align="center">
 
 # 🚖 Uber App
