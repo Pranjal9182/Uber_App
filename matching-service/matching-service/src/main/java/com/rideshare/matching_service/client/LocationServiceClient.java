@@ -1,4 +1,4 @@
-package com.rideshare.matching_service;
+package com.rideshare.matching_service.client;
 
 import com.rideshare.matching_service.dto.NearByDriverResponse;
 import org.springframework.cloud.openfeign.FeignClient;
