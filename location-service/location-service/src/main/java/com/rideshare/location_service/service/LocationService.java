@@ -95,3 +95,8 @@ public void removeDriver(String driverId){
 
 }
 }
+//C:\Users\asus> docker exec -it redis-geo redis-cli
+//127.0.0.1:6379>  ZRANGE drivers:locations 0 -1
+//        1) "driver:2"
+//        2) "driver:1"
+//        3) "driver:3"

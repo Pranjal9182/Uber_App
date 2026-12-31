@@ -23,7 +23,7 @@ public class RideService {
     private final RideRepository rideRepository;
     private final KafkaTemplate<String, RideRequestedEvent> kafkaTemplate;
 
-    private static final String RIDE_REQUESTED_TOPIC = "RIDE.REQUESTED";
+    private static final String RIDE_REQUESTED_TOPIC = "ride.requested";
 
     /**
      * create ride in the DB with REQUESTED STATUS
@@ -66,7 +66,7 @@ public class RideService {
         log.info("RideRequestedEvent published to Kafka for ride: {}", savedRide.getId());
 
 
-        rideRepository.save(savedRide);
+
         return RideResponseMapper.MapToResponse(savedRide);
 
     }

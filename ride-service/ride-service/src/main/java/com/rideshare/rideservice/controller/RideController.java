@@ -27,13 +27,13 @@ public class RideController {
                 .body(rideService.requestRide(rideRequest));
     }
 
-    @GetMapping("{rideId)")
+    @GetMapping("{rideId}")
     public ResponseEntity<RideResponse> getRideById(
             @PathVariable String rideId) {
         return ResponseEntity.ok(rideService.getRideById(rideId));
     }
 
-    @GetMapping("/rider/{riderId)")
+    @GetMapping("/rider/{riderId}")
     public ResponseEntity<List<RideResponse>> getRidesByRider(
             @PathVariable String riderId) {
         return ResponseEntity.ok(rideService.getRidesByRider(riderId));
