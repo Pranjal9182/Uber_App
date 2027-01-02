@@ -36,7 +36,7 @@ public class LocationController {
     }
 
     // called when driver goes offline
-    @DeleteMapping("/drivers/{driverID}")
+    @DeleteMapping("/drivers/{driverId}")
     public ResponseEntity<String> removeDriver(@PathVariable String driverId) {
         locationService.removeDriver(driverId);
         return ResponseEntity.ok("Driver removed successfully");

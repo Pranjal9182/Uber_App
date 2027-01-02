@@ -13,7 +13,7 @@ import com.rideshare.rideservice.service.RideService;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/vi/rides")
+@RequestMapping("/api/v1/rides")
 @Slf4j
 @RequiredArgsConstructor
 public class RideController {

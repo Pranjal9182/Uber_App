@@ -2,8 +2,9 @@ package com.rideshare.rideservice.config;
 
 import org.apache.kafka.clients.admin.NewTopic;
 import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
 import org.springframework.kafka.config.TopicBuilder;
-
+@Configuration
 public class KafkaConfig {
     // Topic where Ride Service published ride request
     // Matching Service subscribers to this topic

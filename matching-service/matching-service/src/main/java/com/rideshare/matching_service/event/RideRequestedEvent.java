@@ -16,7 +16,7 @@ public class RideRequestedEvent {
     private String rideId;
     private double pickupLatitude;
     private double pickupLongitude;
-    private double pickupAddress;
+    private String pickupAddress;
     private double dropLatitude;
     private double dropLongitude;
     private String dropAddress;

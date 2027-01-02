@@ -13,6 +13,7 @@ import java.util.Map;
 
 @RestControllerAdvice
 @Slf4j
+
 public class GlobalExceptionHandler {
 
     @ExceptionHandler({MethodArgumentNotValidException.class})
@@ -24,7 +25,7 @@ public class GlobalExceptionHandler {
                 .forEach(error -> errors.put(error.getField(), error.getDefaultMessage()));
         return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(errors);
     }
-
+@ExceptionHandler({RuntimeException.class})
     public ResponseEntity<Map<String, String>> handleRuntimeException(
             RuntimeException ex) {
         log.error("Runtime Exception: {}", ex.getMessage());
